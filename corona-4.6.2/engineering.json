@@ -448,6 +448,75 @@
                           "source": "vanilla"
                         },
                         {
+                          "key": "tech_fe_assembly_1",
+                          "name": "Robot Manufacturing Nexus",
+                          "description": "An avant-garde assembly complex manned by expert Roboticists, this facility transcends conventional bounds, meticulously realizing the forefront of robotic innovation.",
+                          "area": "engineering",
+                          "base_factor": 1.0,
+                          "base_weight": 20.0,
+                          "category": "Industry",
+                          "cost": 70000,
+                          "feature_unlocks": [
+                            "<b>Building</b>: Robot Manufacturing Nexus"
+                          ],
+                          "is_dangerous": true,
+                          "is_rare": true,
+                          "is_start_tech": false,
+                          "prerequisites": [],
+                          "tier": 5,
+                          "prerequisites_names": [],
+                          "weight_modifiers": [
+                            "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
+                            "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Crisis level: Calamity<br/>    •   Has Enigmatic Engineering Ascension Perk",
+                            "(×<b style='color:red'>0.0</b>) All must be true<br/>&nbsp;&nbsp;•&nbsp; Does NOT have Cosmogenesis Ascension Perk<br/>&nbsp;&nbsp;•&nbsp; Number of conditions true greater than or equal to 4<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Affluence Emporium<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Nourishment Complex<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Dimensional Replicator<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Class-3 Singularity<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Hyper-Forge<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Sky Dome<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Aspis Bastion<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Fractal Administration Processes<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Robot Manufacturing Nexus<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Molecular-Revitalization Institute<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Justice Complex<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Galactic Commerce Hub<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Shrinkspace Depot<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Virtual Bliss Plaza<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Quantum Innovation Nexus<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Quantum Drilling Plant",
+                            "(×<b style='color:red'>0.025</b>) Does NOT have Crisis level: Calamity",
+                            "(×<b style='color:red'>0.0</b>) Has Hive Mind Authority",
+                            "(×<b style='color:lime'>1.5</b>) Has Enigmatic Engineering Ascension Perk",
+                            "(×<b style='color:lime'>2.0</b>) Any Owned Planet<br/>    •   Is Synaptic Lathe<br/>    •   Pop count is greater than 5000"
+                          ],
+                          "potential": [
+                            "One must be true\n    •   Has Technology: Machine Template System\n    •   Has Technology: Machine Template System"
+                          ],
+                          "children": [
+                            {
+                              "key": "tech_fe_assembly_2",
+                              "name": "Robot Quantum Production Hub",
+                              "description": "A marvel in engineering, this facility's quantic assembly line uses entanglement converters to craft machine parts down to the most minute detail. Not a single atom is misplaced.",
+                              "area": "engineering",
+                              "base_factor": 1.0,
+                              "base_weight": 20.0,
+                              "category": "Industry",
+                              "cost": 70000,
+                              "feature_unlocks": [
+                                "<b>Building</b>: Robot Quantum Production Hub"
+                              ],
+                              "is_dangerous": true,
+                              "is_rare": true,
+                              "is_start_tech": false,
+                              "prerequisites": [
+                                "tech_fe_assembly_1"
+                              ],
+                              "tier": 5,
+                              "prerequisites_names": [
+                                {
+                                  "name": "Robot Manufacturing Nexus",
+                                  "key": "tech_fe_assembly_1"
+                                }
+                              ],
+                              "weight_modifiers": [
+                                "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
+                                "(×<b style='color:red'>0.0</b>) Does NOT have Cosmogenesis Ascension Perk"
+                              ],
+                              "potential": [],
+                              "children": [],
+                              "is_event": false,
+                              "source": "vanilla"
+                            }
+                          ],
+                          "is_event": false,
+                          "source": "vanilla"
+                        },
+                        {
                           "key": "tech_robot_assembly_complex",
                           "name": "Robotic Assembly Systems",
                           "description": "Advanced templates allow us to drastically increase the assembly of new robots.",
@@ -2230,75 +2299,6 @@
           "source": "vanilla"
         },
         {
-          "key": "tech_fe_assembly_1",
-          "name": "Robot Manufacturing Nexus",
-          "description": "An avant-garde assembly complex manned by expert Roboticists, this facility transcends conventional bounds, meticulously realizing the forefront of robotic innovation.",
-          "area": "engineering",
-          "base_factor": 1.0,
-          "base_weight": 20.0,
-          "category": "Industry",
-          "cost": 70000,
-          "feature_unlocks": [
-            "<b>Building</b>: Robot Manufacturing Nexus"
-          ],
-          "is_dangerous": true,
-          "is_rare": true,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 5,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
-            "(×<b style='color:red'>0.0</b>) All must be false<br/>    •   Has Crisis level: Calamity<br/>    •   Has Enigmatic Engineering Ascension Perk",
-            "(×<b style='color:red'>0.0</b>) All must be true<br/>&nbsp;&nbsp;•&nbsp; Does NOT have Cosmogenesis Ascension Perk<br/>&nbsp;&nbsp;•&nbsp; Number of conditions true greater than or equal to 4<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Affluence Emporium<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Nourishment Complex<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Dimensional Replicator<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Class-3 Singularity<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Hyper-Forge<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Sky Dome<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Aspis Bastion<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Fractal Administration Processes<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Robot Manufacturing Nexus<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Molecular-Revitalization Institute<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Justice Complex<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Galactic Commerce Hub<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Shrinkspace Depot<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Virtual Bliss Plaza<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Quantum Innovation Nexus<br/>&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp; Has Technology: Quantum Drilling Plant",
-            "(×<b style='color:red'>0.025</b>) Does NOT have Crisis level: Calamity",
-            "(×<b style='color:red'>0.0</b>) Has Hive Mind Authority",
-            "(×<b style='color:lime'>1.5</b>) Has Enigmatic Engineering Ascension Perk",
-            "(×<b style='color:lime'>2.0</b>) Any Owned Planet<br/>    •   Is Synaptic Lathe<br/>    •   Pop count is greater than 5000"
-          ],
-          "potential": [
-            "One must be true\n    •   Has Technology: Machine Template System\n    •   Has Technology: Machine Template System"
-          ],
-          "children": [
-            {
-              "key": "tech_fe_assembly_2",
-              "name": "Robot Quantum Production Hub",
-              "description": "A marvel in engineering, this facility's quantic assembly line uses entanglement converters to craft machine parts down to the most minute detail. Not a single atom is misplaced.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 20.0,
-              "category": "Industry",
-              "cost": 70000,
-              "feature_unlocks": [
-                "<b>Building</b>: Robot Quantum Production Hub"
-              ],
-              "is_dangerous": true,
-              "is_rare": true,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_fe_assembly_1"
-              ],
-              "tier": 5,
-              "prerequisites_names": [
-                {
-                  "name": "Robot Manufacturing Nexus",
-                  "key": "tech_fe_assembly_1"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:red'>0.0</b>) Has policy Robotic Workers Outlawed",
-                "(×<b style='color:red'>0.0</b>) Does NOT have Cosmogenesis Ascension Perk"
-              ],
-              "potential": [],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
           "key": "tech_fe_affluence_1",
           "name": "Affluence Emporium",
           "description": "This center anticipates and fulfills material desires using an advanced procurement algorithm, delivering satisfaction before the populace realizes their wants.",
@@ -3600,6 +3600,58 @@
                       ],
                       "is_event": false,
                       "source": "vanilla"
+                    },
+                    {
+                      "key": "tech_repeatable_weapon_type_explosive_damage",
+                      "name": "Thermodynamic Yield Control",
+                      "description": "With the chemical reaction tightly controlled by missile-board microprocessors, warhead detonations can be tuned for maximum effect for local conditions at the time of impact.",
+                      "area": "engineering",
+                      "base_factor": 0.5,
+                      "base_weight": 7.5,
+                      "category": "Propulsion",
+                      "cost": 50000,
+                      "feature_unlocks": [
+                        "Explosive Weapon Damage +5%"
+                      ],
+                      "is_dangerous": false,
+                      "is_rare": false,
+                      "is_start_tech": false,
+                      "prerequisites": [],
+                      "tier": 5,
+                      "prerequisites_names": [],
+                      "weight_modifiers": [],
+                      "potential": [
+                        "One must be true\n    •   Has Technology: Antimatter Missiles\n    •   Has Technology: Whirlwind Missiles"
+                      ],
+                      "children": [],
+                      "is_event": false,
+                      "source": "vanilla"
+                    },
+                    {
+                      "key": "tech_repeatable_weapon_type_explosive_fire_rate",
+                      "name": "Miniaturized Pre-Igniters",
+                      "description": "Advances in miniaturization allow for more rapid loading and discharging of rocket-propelled payloads.",
+                      "area": "engineering",
+                      "base_factor": 0.5,
+                      "base_weight": 7.5,
+                      "category": "Propulsion",
+                      "cost": 50000,
+                      "feature_unlocks": [
+                        "Explosive Weapon Fire Rate +5%"
+                      ],
+                      "is_dangerous": false,
+                      "is_rare": false,
+                      "is_start_tech": false,
+                      "prerequisites": [],
+                      "tier": 5,
+                      "prerequisites_names": [],
+                      "weight_modifiers": [],
+                      "potential": [
+                        "One must be true\n    •   Has Technology: Antimatter Missiles\n    •   Has Technology: Whirlwind Missiles"
+                      ],
+                      "children": [],
+                      "is_event": false,
+                      "source": "vanilla"
                     }
                   ],
                   "is_event": false,
@@ -4170,77 +4222,6 @@
           "source": "vanilla"
         },
         {
-          "key": "tech_swarmer_missiles_1",
-          "name": "Swarmer Missiles",
-          "description": "These smaller missiles are launched in volleys and have been specifically designed to overwhelm enemy point-defense systems.",
-          "area": "engineering",
-          "base_factor": 1.0,
-          "base_weight": 75.0,
-          "category": "Propulsion",
-          "cost": 2500,
-          "feature_unlocks": [
-            "<b>Component</b>: Bio-Swarmer Missiles",
-            "<b>Component</b>: Spore Launcher",
-            "<b>Component</b>: Swarmer Missiles",
-            "<b>Starbase Module</b>: Swarmer Missiles"
-          ],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 2,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-            "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
-            "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
-          ],
-          "potential": [
-            "One must be true\n    •   Has Technology: Harbingers\n    •   Has Technology: Stingers\n    •   Has Technology: Fusion Missiles"
-          ],
-          "children": [
-            {
-              "key": "tech_swarmer_missiles_2",
-              "name": "Whirlwind Missiles",
-              "description": "New miniaturization techniques will allow us to equip swarmer missiles with more powerful warheads and improved flight performance.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 40.0,
-              "category": "Propulsion",
-              "cost": 10000,
-              "feature_unlocks": [
-                "<b>Component</b>: Barbed Spore Launcher",
-                "<b>Component</b>: Bio-Whirlwind Missiles",
-                "<b>Component</b>: Whirlwind Missiles"
-              ],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_swarmer_missiles_1"
-              ],
-              "tier": 4,
-              "prerequisites_names": [
-                {
-                  "name": "Swarmer Missiles",
-                  "key": "tech_swarmer_missiles_1"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
-                "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
-                "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
-              ],
-              "potential": [],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
           "key": "tech_waystation_1",
           "name": "Waystations",
           "description": "Waystations collect celestial resources and form interstellar trade routes.",
@@ -4559,6 +4540,77 @@
                   "source": "vanilla"
                 },
                 {
+                  "key": "tech_modular_engineering",
+                  "name": "Modular Engineering",
+                  "description": "Streamlined starbase construction procedures, using modular designs, will reduce the present build cost and time.",
+                  "area": "engineering",
+                  "base_factor": 0.5,
+                  "base_weight": 35.0,
+                  "category": "Voidcraft",
+                  "cost": 3000,
+                  "feature_unlocks": [
+                    "Station Building Cost -25%",
+                    "Station Module Cost -25%"
+                  ],
+                  "is_dangerous": false,
+                  "is_rare": true,
+                  "is_start_tech": false,
+                  "prerequisites": [],
+                  "tier": 2,
+                  "prerequisites_names": [],
+                  "weight_modifiers": [
+                    "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1<br/>    •   Any Leader in council has trait Curator 1"
+                  ],
+                  "potential": [
+                    "One must be true\n    •   Has Technology: Starhold\n    •   Has Technology: Improved Wayline Logistics"
+                  ],
+                  "children": [
+                    {
+                      "key": "tech_space_defense_station_improvement",
+                      "name": "Corps of Engineers",
+                      "description": "The creation of a dedicated naval engineering corps will greatly benefit the construction of deep space defense platforms, decreasing building costs and increasing durability.",
+                      "area": "engineering",
+                      "base_factor": 0.5,
+                      "base_weight": 25.0,
+                      "category": "Voidcraft",
+                      "cost": 6000,
+                      "feature_unlocks": [
+                        "Station Upgrade Cost -15%",
+                        "Station Upgrade Speed +25%"
+                      ],
+                      "is_dangerous": false,
+                      "is_rare": true,
+                      "is_start_tech": false,
+                      "prerequisites": [
+                        "tech_modular_engineering",
+                        "tech_starbase_4"
+                      ],
+                      "tier": 3,
+                      "prerequisites_names": [
+                        {
+                          "name": "Star Fortress",
+                          "key": "tech_starbase_4"
+                        },
+                        {
+                          "name": "Modular Engineering",
+                          "key": "tech_modular_engineering"
+                        }
+                      ],
+                      "weight_modifiers": [
+                        "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1<br/>    •   Any Leader in council has trait Curator 1",
+                        "(×<b style='color:lime'>1.5</b>) Is a Bulwark (specialised subject)",
+                        "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic"
+                      ],
+                      "potential": [],
+                      "children": [],
+                      "is_event": false,
+                      "source": "vanilla"
+                    }
+                  ],
+                  "is_event": false,
+                  "source": "vanilla"
+                },
+                {
                   "key": "tech_orbital_ring_tier_1",
                   "name": "Orbital Rings",
                   "description": "Allows the construction of massive, band-shaped starbases in stable orbit around colonized planets.",
@@ -4688,7 +4740,37 @@
                       "potential": [
                         "Is NOT a Nomadic Empire"
                       ],
-                      "children": [],
+                      "children": [
+                        {
+                          "key": "tech_juggernaut",
+                          "name": "Juggernaut",
+                          "description": "A mobile space base of unparalleled proportions, the Juggernaut ship class takes offensive warfare to a whole new level.",
+                          "area": "engineering",
+                          "base_factor": 0.25,
+                          "base_weight": 5.0,
+                          "category": "Voidcraft",
+                          "cost": 24000,
+                          "feature_unlocks": [],
+                          "is_dangerous": false,
+                          "is_rare": true,
+                          "is_start_tech": false,
+                          "prerequisites": [],
+                          "tier": 5,
+                          "prerequisites_names": [],
+                          "weight_modifiers": [
+                            "(×<b style='color:lime'>1.5</b>) One must be true<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3",
+                            "(×<b style='color:lime'>1.25</b>) Has Technology: Titans"
+                          ],
+                          "potential": [
+                            "One must be true\n    •   Has Technology: Citadel\n    •   Has Technology: Arkship Construction",
+                            "One must be true\n    •   Has Technology: Battleships\n    •   Has Technology: Advanced Harbinger Development",
+                            "Has DLC Federations"
+                          ],
+                          "children": [],
+                          "is_event": false,
+                          "source": "vanilla"
+                        }
+                      ],
                       "is_event": false,
                       "source": "vanilla"
                     }
@@ -5251,6 +5333,371 @@
                           "source": "vanilla"
                         },
                         {
+                          "key": "tech_titans",
+                          "name": "Titans",
+                          "description": "Designing ships at this scale allows for a deadly combination of exceptional firepower and cutting-edge auxiliary support. Titan configurations may serve as highly versatile flagships which are also capable of bolstering surrounding vessels or ensnaring hostiles.",
+                          "area": "engineering",
+                          "base_factor": 1.0,
+                          "base_weight": 30.0,
+                          "category": "Voidcraft",
+                          "cost": 16000,
+                          "feature_unlocks": [
+                            "<b>Component</b>: Ion Cannon",
+                            "<b>Component</b>: Perdition Beam",
+                            "<b>Ship Size</b>: Titan",
+                            "<b>Starbase Upgrade</b>: Ion Cannon",
+                            "Fleet Command Limit +80"
+                          ],
+                          "is_dangerous": false,
+                          "is_rare": false,
+                          "is_start_tech": false,
+                          "prerequisites": [],
+                          "tier": 5,
+                          "prerequisites_names": [],
+                          "weight_modifiers": [
+                            "(×<b style='color:red'>0.1</b>) NOT Number of years since game start is greater than 100",
+                            "(×<b style='color:lime'>10.0</b>) Any Neighbor Country<br/>    •   Has Technology: Titans",
+                            "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 130",
+                            "(×<b style='color:lime'>3.0</b>) Number of years since game start is greater than 140",
+                            "(×<b style='color:lime'>4.0</b>) Number of years since game start is greater than 150",
+                            "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
+                          ],
+                          "potential": [
+                            "One must be true\n    •   Has Technology: Battleships\n    •   Has Technology: Advanced Stinger Development",
+                            "Has DLC Apocalypse"
+                          ],
+                          "children": [
+                            {
+                              "key": "tech_titan_hull_1",
+                              "name": "Improved Titan Hulls",
+                              "description": "Advances in building techniques will allow for the construction of sturdier and more durable titans.",
+                              "area": "engineering",
+                              "base_factor": 1.0,
+                              "base_weight": 25.0,
+                              "category": "Voidcraft",
+                              "cost": 20000,
+                              "feature_unlocks": [
+                                "Titan Hull Points +10%"
+                              ],
+                              "is_dangerous": false,
+                              "is_rare": true,
+                              "is_start_tech": false,
+                              "prerequisites": [
+                                "tech_titans"
+                              ],
+                              "tier": 5,
+                              "prerequisites_names": [
+                                {
+                                  "name": "Titans",
+                                  "key": "tech_titans"
+                                }
+                              ],
+                              "weight_modifiers": [
+                                "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Spark of Genius 1<br/>    •   Any Leader in council has trait Spark of Genius 2<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1",
+                                "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
+                              ],
+                              "potential": [],
+                              "children": [
+                                {
+                                  "key": "tech_titan_hull_2",
+                                  "name": "Advanced Titan Hulls",
+                                  "description": "The latest generation of titan hulls have optimized structural integrity fields and improved bulkheads.",
+                                  "area": "engineering",
+                                  "base_factor": 1.0,
+                                  "base_weight": 20.0,
+                                  "category": "Voidcraft",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "Titan Hull Points +10%"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_titan_hull_1"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Improved Titan Hulls",
+                                      "key": "tech_titan_hull_1"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Spark of Genius 1<br/>    •   Any Leader in council has trait Spark of Genius 2<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1",
+                                    "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
+                                  ],
+                                  "potential": [],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                }
+                              ],
+                              "is_event": false,
+                              "source": "vanilla"
+                            },
+                            {
+                              "key": "tech_colossus",
+                              "name": "Colossi",
+                              "description": "Advances in mega-engineering blur the lines between reality and fantasy in the form of Colossus-type military vessels. These immense, single-weapon platforms are capable of radically altering or obliterating entire worlds at the push of a button.",
+                              "area": "engineering",
+                              "base_factor": 1.0,
+                              "base_weight": 0.0,
+                              "category": "Voidcraft",
+                              "cost": 24000,
+                              "feature_unlocks": [],
+                              "is_dangerous": false,
+                              "is_rare": true,
+                              "is_start_tech": false,
+                              "prerequisites": [
+                                "tech_titans"
+                              ],
+                              "tier": 5,
+                              "prerequisites_names": [
+                                {
+                                  "name": "Titans",
+                                  "key": "tech_titans"
+                                }
+                              ],
+                              "weight_modifiers": [],
+                              "potential": [
+                                "Has DLC Apocalypse"
+                              ],
+                              "children": [
+                                {
+                                  "key": "tech_pk_neutron",
+                                  "name": "Neutron Sweeping",
+                                  "description": "An accelerated plume of neutron radiation \"paints\" the planet surface, severely degrading most materials and directly destroying biological tissue.",
+                                  "area": "physics",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Particles",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: Neutron Sweep"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Particles 1",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk",
+                                    "One must be true\n    •   All must be false\n\t    •   Has Spiritualist Ethic\n\t    •   One must be true\n\t\t    •   Has Fanatic Spiritualist Ethic\n\t\t    •   Has Absolute Spiritualist Ethic\n    •   NOT One must be true\n\t    •   Has Mind Over Matter Ascension Perk\n\t    •   Has Origin Teachers of the Shroud\n\t    •   Has Origin Endbringers\n\t    •   One must be true\n\t\t    •   Has Government Civic: Chosen\n\t\t    •   Has Government Civic: Chosen Many\n\t\t    •   Has Government Civic: Apostle Network\n\t\t    •   Has Government Civic: Chosen Executives\n\t    •   All must be true\n\t\t    •   Has Origin Shroud-Forged\n\t\t    •   Finished the Forged by the Shroud situation by supporting the Shroud",
+                                    "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                },
+                                {
+                                  "key": "tech_pk_shielder",
+                                  "name": "Global Pacification",
+                                  "description": "A shielding field is deployed around a planet, creating a barrier that is permanent and impenetrable (save for some wavelengths of light).",
+                                  "area": "physics",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Field Manipulation",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: Global Pacifier"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Field Manipulation 1",
+                                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                },
+                                {
+                                  "key": "tech_pk_godray",
+                                  "name": "Divine Stimulus",
+                                  "description": "An arcane catalyst amplifying certain psionic wavelengths, capable of inducing hallucinations (religious experiences) in biological brains, and severe disruption (brain death) in electronic ones.",
+                                  "area": "society",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Psionics",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: Divine Enforcer"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Psionics 1"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk",
+                                    "One must be true\n    •   Has Spiritualist Ethic\n    •   One must be true\n\t    •   Has Fanatic Spiritualist Ethic\n\t    •   Has Absolute Spiritualist Ethic",
+                                    "One must be true\n    •   Has Mind Over Matter Ascension Perk\n    •   Has Origin Teachers of the Shroud\n    •   Has Origin Endbringers\n    •   One must be true\n\t    •   Has Government Civic: Chosen\n\t    •   Has Government Civic: Chosen Many\n\t    •   Has Government Civic: Apostle Network\n\t    •   Has Government Civic: Chosen Executives\n    •   All must be true\n\t    •   Has Origin Shroud-Forged\n\t    •   Finished the Forged by the Shroud situation by supporting the Shroud"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                },
+                                {
+                                  "key": "tech_pk_smelter",
+                                  "name": "Planet Smelting",
+                                  "description": "Focusing a searing energy beam into the planet's mantle, the Smelter destabilizes its core, triggering tectonic chaos and rendering the surface violently unstable.",
+                                  "area": "engineering",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Voidcraft",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: Planet Smelter"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk",
+                                    "One must be true\n    •   Has Origin Red Giant\n    •   One must be true\n\t    •   Has Government Civic: Planet Forgers\n\t    •   Has Government Civic: Volcanic Nesting\n\t    •   Has Government Civic: Thermal Optimizers\n\t    •   Has Government Civic: Planetary Architects\n    •   Founder Species :\n\t    •   Has trait Thermophile\n    •   Has Galactic Hyperthermia Ascension Perk"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                },
+                                {
+                                  "key": "tech_pk_cracker",
+                                  "name": "Core Cracking",
+                                  "description": "A directed feed of thermic energy superheats the atmosphere and agitates the planet's core, setting up disastrous tectonic events. A final and comparatively minute concussive blast is then delivered, cracking the planet open.",
+                                  "area": "engineering",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Voidcraft",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: World Cracker"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk",
+                                    "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                },
+                                {
+                                  "key": "tech_pk_nanobots",
+                                  "name": "Atmospheric Nanobot Dispersal",
+                                  "description": "Swarms of nanobots are dispersed in the atmosphere. They infect sapient beings and restructure themselves into cybernetic implants, turning their unwitting hosts into cyborgs slaved to the Machine Intelligence.",
+                                  "area": "engineering",
+                                  "base_factor": 0.5,
+                                  "base_weight": 10.0,
+                                  "category": "Voidcraft",
+                                  "cost": 24000,
+                                  "feature_unlocks": [
+                                    "<b>Component</b>: Nanobot Diffuser"
+                                  ],
+                                  "is_dangerous": false,
+                                  "is_rare": true,
+                                  "is_start_tech": false,
+                                  "prerequisites": [
+                                    "tech_colossus"
+                                  ],
+                                  "tier": 5,
+                                  "prerequisites_names": [
+                                    {
+                                      "name": "Colossi",
+                                      "key": "tech_colossus"
+                                    }
+                                  ],
+                                  "weight_modifiers": [
+                                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
+                                  ],
+                                  "potential": [
+                                    "Has DLC Apocalypse",
+                                    "Has Colossus Project Ascension Perk",
+                                    "Has Government Civic: Driven Assimilator"
+                                  ],
+                                  "children": [],
+                                  "is_event": false,
+                                  "source": "vanilla"
+                                }
+                              ],
+                              "is_event": false,
+                              "source": "vanilla"
+                            }
+                          ],
+                          "is_event": false,
+                          "source": "vanilla"
+                        },
+                        {
                           "key": "tech_battleship_build_speed",
                           "name": "Standardized Battleship Patterns",
                           "description": "Establishing new standards for how we design and construct massive battleships greatly improves the speed at which they can be assembled.",
@@ -5439,6 +5886,141 @@
                     "Country does NOT use biological ships"
                   ],
                   "children": [],
+                  "is_event": false,
+                  "source": "vanilla"
+                },
+                {
+                  "key": "tech_arkship_construction",
+                  "name": "Arkship Construction",
+                  "description": "Our society need not be limited to one home. With the ability to construct additional Arkships, every direction becomes a path, and every path becomes ours.",
+                  "area": "engineering",
+                  "base_factor": 1000.0,
+                  "base_weight": 65000.0,
+                  "category": "Voidcraft",
+                  "cost": 4000,
+                  "feature_unlocks": [],
+                  "is_dangerous": false,
+                  "is_rare": false,
+                  "is_start_tech": false,
+                  "prerequisites": [],
+                  "tier": 3,
+                  "prerequisites_names": [],
+                  "weight_modifiers": [],
+                  "potential": [
+                    "Is a Nomadic Empire",
+                    "One must be true\n    •   Has Technology: Destroyers\n    •   Has Technology: Weavers"
+                  ],
+                  "children": [
+                    {
+                      "key": "tech_arkship_tier_2",
+                      "name": "Arkship Engineering",
+                      "description": "Refined structural design and improved drive systems allow for a new generation of Arkships: carrying more of who we are, further than we have ever gone.",
+                      "area": "engineering",
+                      "base_factor": 1.0,
+                      "base_weight": 60.0,
+                      "category": "Voidcraft",
+                      "cost": 5000,
+                      "feature_unlocks": [],
+                      "is_dangerous": false,
+                      "is_rare": false,
+                      "is_start_tech": false,
+                      "prerequisites": [
+                        "tech_arkship_construction"
+                      ],
+                      "tier": 3,
+                      "prerequisites_names": [
+                        {
+                          "name": "Arkship Construction",
+                          "key": "tech_arkship_construction"
+                        }
+                      ],
+                      "weight_modifiers": [
+                        "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Construction"
+                      ],
+                      "potential": [
+                        "Is a Nomadic Empire",
+                        "One must be true\n    •   Has Technology: Cruisers\n    •   Has Technology: Harbingers"
+                      ],
+                      "children": [
+                        {
+                          "key": "tech_arkship_tier_3",
+                          "name": "Arkship Mastery",
+                          "description": "The pinnacle of mobile megastructure engineering. These Arkships represent the full extent of what a traveling civilization can achieve.",
+                          "area": "engineering",
+                          "base_factor": 1.0,
+                          "base_weight": 40.0,
+                          "category": "Voidcraft",
+                          "cost": 10000,
+                          "feature_unlocks": [
+                            "<b>Starbase Module</b>: Capital Shipyard",
+                            "<b>Starbase Module</b>: Devastator Mount"
+                          ],
+                          "is_dangerous": false,
+                          "is_rare": false,
+                          "is_start_tech": false,
+                          "prerequisites": [
+                            "tech_arkship_tier_2"
+                          ],
+                          "tier": 4,
+                          "prerequisites_names": [
+                            {
+                              "name": "Arkship Engineering",
+                              "key": "tech_arkship_tier_2"
+                            }
+                          ],
+                          "weight_modifiers": [
+                            "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Construction",
+                            "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Finished Tradition"
+                          ],
+                          "potential": [
+                            "One must be true\n    •   Has Technology: Stingers\n    •   Has Technology: Battleships",
+                            "Is a Nomadic Empire"
+                          ],
+                          "children": [],
+                          "is_event": false,
+                          "source": "vanilla"
+                        }
+                      ],
+                      "is_event": false,
+                      "source": "vanilla"
+                    },
+                    {
+                      "key": "tech_military_arkship",
+                      "name": "Military Arkships",
+                      "description": "Military Arkships are the armored core of a nomadic empire. Purpose-built for combat, they carry devastating firepower wherever the fleet travels.",
+                      "area": "engineering",
+                      "base_factor": 1.0,
+                      "base_weight": 65.0,
+                      "category": "Voidcraft",
+                      "cost": 4000,
+                      "feature_unlocks": [],
+                      "is_dangerous": false,
+                      "is_rare": false,
+                      "is_start_tech": false,
+                      "prerequisites": [
+                        "tech_arkship_construction"
+                      ],
+                      "tier": 3,
+                      "prerequisites_names": [
+                        {
+                          "name": "Arkship Construction",
+                          "key": "tech_arkship_construction"
+                        }
+                      ],
+                      "weight_modifiers": [
+                        "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Engineering",
+                        "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Mastery",
+                        "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
+                      ],
+                      "potential": [
+                        "One must be true\n    •   Has Technology: Destroyers\n    •   Has Technology: Advanced Mauler Development",
+                        "Is a Nomadic Empire"
+                      ],
+                      "children": [],
+                      "is_event": false,
+                      "source": "vanilla"
+                    }
+                  ],
                   "is_event": false,
                   "source": "vanilla"
                 }
@@ -5722,577 +6304,6 @@
           "source": "vanilla"
         },
         {
-          "key": "tech_modular_engineering",
-          "name": "Modular Engineering",
-          "description": "Streamlined starbase construction procedures, using modular designs, will reduce the present build cost and time.",
-          "area": "engineering",
-          "base_factor": 0.5,
-          "base_weight": 35.0,
-          "category": "Voidcraft",
-          "cost": 3000,
-          "feature_unlocks": [
-            "Station Building Cost -25%",
-            "Station Module Cost -25%"
-          ],
-          "is_dangerous": false,
-          "is_rare": true,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 2,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:red'>0.5</b>) All must be false<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1<br/>    •   Any Leader in council has trait Curator 1"
-          ],
-          "potential": [
-            "One must be true\n    •   Has Technology: Starhold\n    •   Has Technology: Improved Wayline Logistics"
-          ],
-          "children": [
-            {
-              "key": "tech_space_defense_station_improvement",
-              "name": "Corps of Engineers",
-              "description": "The creation of a dedicated naval engineering corps will greatly benefit the construction of deep space defense platforms, decreasing building costs and increasing durability.",
-              "area": "engineering",
-              "base_factor": 0.5,
-              "base_weight": 25.0,
-              "category": "Voidcraft",
-              "cost": 6000,
-              "feature_unlocks": [
-                "Station Upgrade Cost -15%",
-                "Station Upgrade Speed +25%"
-              ],
-              "is_dangerous": false,
-              "is_rare": true,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_modular_engineering",
-                "tech_starbase_4"
-              ],
-              "tier": 3,
-              "prerequisites_names": [
-                {
-                  "name": "Star Fortress",
-                  "key": "tech_starbase_4"
-                },
-                {
-                  "name": "Modular Engineering",
-                  "key": "tech_modular_engineering"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1<br/>    •   Any Leader in council has trait Curator 1",
-                "(×<b style='color:lime'>1.5</b>) Is a Bulwark (specialised subject)",
-                "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has Militarist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Militarist Ethic<br/>\t    •   Has Absolute Militarist Ethic"
-              ],
-              "potential": [],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_arkship_construction",
-          "name": "Arkship Construction",
-          "description": "Our society need not be limited to one home. With the ability to construct additional Arkships, every direction becomes a path, and every path becomes ours.",
-          "area": "engineering",
-          "base_factor": 1000.0,
-          "base_weight": 65000.0,
-          "category": "Voidcraft",
-          "cost": 4000,
-          "feature_unlocks": [],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 3,
-          "prerequisites_names": [],
-          "weight_modifiers": [],
-          "potential": [
-            "Is a Nomadic Empire",
-            "One must be true\n    •   Has Technology: Destroyers\n    •   Has Technology: Weavers"
-          ],
-          "children": [
-            {
-              "key": "tech_arkship_tier_2",
-              "name": "Arkship Engineering",
-              "description": "Refined structural design and improved drive systems allow for a new generation of Arkships: carrying more of who we are, further than we have ever gone.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 60.0,
-              "category": "Voidcraft",
-              "cost": 5000,
-              "feature_unlocks": [],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_arkship_construction"
-              ],
-              "tier": 3,
-              "prerequisites_names": [
-                {
-                  "name": "Arkship Construction",
-                  "key": "tech_arkship_construction"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Construction"
-              ],
-              "potential": [
-                "Is a Nomadic Empire",
-                "One must be true\n    •   Has Technology: Cruisers\n    •   Has Technology: Harbingers"
-              ],
-              "children": [
-                {
-                  "key": "tech_arkship_tier_3",
-                  "name": "Arkship Mastery",
-                  "description": "The pinnacle of mobile megastructure engineering. These Arkships represent the full extent of what a traveling civilization can achieve.",
-                  "area": "engineering",
-                  "base_factor": 1.0,
-                  "base_weight": 40.0,
-                  "category": "Voidcraft",
-                  "cost": 10000,
-                  "feature_unlocks": [
-                    "<b>Starbase Module</b>: Capital Shipyard",
-                    "<b>Starbase Module</b>: Devastator Mount"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": false,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_arkship_tier_2"
-                  ],
-                  "tier": 4,
-                  "prerequisites_names": [
-                    {
-                      "name": "Arkship Engineering",
-                      "key": "tech_arkship_tier_2"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Construction",
-                    "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Finished Tradition"
-                  ],
-                  "potential": [
-                    "One must be true\n    •   Has Technology: Stingers\n    •   Has Technology: Battleships",
-                    "Is a Nomadic Empire"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                }
-              ],
-              "is_event": false,
-              "source": "vanilla"
-            },
-            {
-              "key": "tech_military_arkship",
-              "name": "Military Arkships",
-              "description": "Military Arkships are the armored core of a nomadic empire. Purpose-built for combat, they carry devastating firepower wherever the fleet travels.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 65.0,
-              "category": "Voidcraft",
-              "cost": 4000,
-              "feature_unlocks": [],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_arkship_construction"
-              ],
-              "tier": 3,
-              "prerequisites_names": [
-                {
-                  "name": "Arkship Construction",
-                  "key": "tech_arkship_construction"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Engineering",
-                "(×<b style='color:lime'>5.0</b>) Has Technology: Arkship Mastery",
-                "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
-              ],
-              "potential": [
-                "One must be true\n    •   Has Technology: Destroyers\n    •   Has Technology: Advanced Mauler Development",
-                "Is a Nomadic Empire"
-              ],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_titans",
-          "name": "Titans",
-          "description": "Designing ships at this scale allows for a deadly combination of exceptional firepower and cutting-edge auxiliary support. Titan configurations may serve as highly versatile flagships which are also capable of bolstering surrounding vessels or ensnaring hostiles.",
-          "area": "engineering",
-          "base_factor": 1.0,
-          "base_weight": 30.0,
-          "category": "Voidcraft",
-          "cost": 16000,
-          "feature_unlocks": [
-            "<b>Component</b>: Ion Cannon",
-            "<b>Component</b>: Perdition Beam",
-            "<b>Ship Size</b>: Titan",
-            "<b>Starbase Upgrade</b>: Ion Cannon",
-            "Fleet Command Limit +80"
-          ],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 5,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:red'>0.1</b>) NOT Number of years since game start is greater than 100",
-            "(×<b style='color:lime'>10.0</b>) Any Neighbor Country<br/>    •   Has Technology: Titans",
-            "(×<b style='color:lime'>2.0</b>) Number of years since game start is greater than 130",
-            "(×<b style='color:lime'>3.0</b>) Number of years since game start is greater than 140",
-            "(×<b style='color:lime'>4.0</b>) Number of years since game start is greater than 150",
-            "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
-          ],
-          "potential": [
-            "One must be true\n    •   Has Technology: Battleships\n    •   Has Technology: Advanced Stinger Development",
-            "Has DLC Apocalypse"
-          ],
-          "children": [
-            {
-              "key": "tech_titan_hull_1",
-              "name": "Improved Titan Hulls",
-              "description": "Advances in building techniques will allow for the construction of sturdier and more durable titans.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 25.0,
-              "category": "Voidcraft",
-              "cost": 20000,
-              "feature_unlocks": [
-                "Titan Hull Points +10%"
-              ],
-              "is_dangerous": false,
-              "is_rare": true,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_titans"
-              ],
-              "tier": 5,
-              "prerequisites_names": [
-                {
-                  "name": "Titans",
-                  "key": "tech_titans"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Spark of Genius 1<br/>    •   Any Leader in council has trait Spark of Genius 2<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1",
-                "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
-              ],
-              "potential": [],
-              "children": [
-                {
-                  "key": "tech_titan_hull_2",
-                  "name": "Advanced Titan Hulls",
-                  "description": "The latest generation of titan hulls have optimized structural integrity fields and improved bulkheads.",
-                  "area": "engineering",
-                  "base_factor": 1.0,
-                  "base_weight": 20.0,
-                  "category": "Voidcraft",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "Titan Hull Points +10%"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_titan_hull_1"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Improved Titan Hulls",
-                      "key": "tech_titan_hull_1"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.25</b>) All must be false<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Spark of Genius 1<br/>    •   Any Leader in council has trait Spark of Genius 2<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1",
-                    "(×<b style='color:lime'>1.25</b>) Has Supremacy Traditions Tradition"
-                  ],
-                  "potential": [],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                }
-              ],
-              "is_event": false,
-              "source": "vanilla"
-            },
-            {
-              "key": "tech_colossus",
-              "name": "Colossi",
-              "description": "Advances in mega-engineering blur the lines between reality and fantasy in the form of Colossus-type military vessels. These immense, single-weapon platforms are capable of radically altering or obliterating entire worlds at the push of a button.",
-              "area": "engineering",
-              "base_factor": 1.0,
-              "base_weight": 0.0,
-              "category": "Voidcraft",
-              "cost": 24000,
-              "feature_unlocks": [],
-              "is_dangerous": false,
-              "is_rare": true,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_titans"
-              ],
-              "tier": 5,
-              "prerequisites_names": [
-                {
-                  "name": "Titans",
-                  "key": "tech_titans"
-                }
-              ],
-              "weight_modifiers": [],
-              "potential": [
-                "Has DLC Apocalypse"
-              ],
-              "children": [
-                {
-                  "key": "tech_pk_neutron",
-                  "name": "Neutron Sweeping",
-                  "description": "An accelerated plume of neutron radiation \"paints\" the planet surface, severely degrading most materials and directly destroying biological tissue.",
-                  "area": "physics",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Particles",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: Neutron Sweep"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Particles 1",
-                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Materialist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Materialist Ethic<br/>\t    •   Has Absolute Materialist Ethic"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk",
-                    "One must be true\n    •   All must be false\n\t    •   Has Spiritualist Ethic\n\t    •   One must be true\n\t\t    •   Has Fanatic Spiritualist Ethic\n\t\t    •   Has Absolute Spiritualist Ethic\n    •   NOT One must be true\n\t    •   Has Mind Over Matter Ascension Perk\n\t    •   Has Origin Teachers of the Shroud\n\t    •   Has Origin Endbringers\n\t    •   One must be true\n\t\t    •   Has Government Civic: Chosen\n\t\t    •   Has Government Civic: Chosen Many\n\t\t    •   Has Government Civic: Apostle Network\n\t\t    •   Has Government Civic: Chosen Executives\n\t    •   All must be true\n\t\t    •   Has Origin Shroud-Forged\n\t\t    •   Finished the Forged by the Shroud situation by supporting the Shroud",
-                    "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                },
-                {
-                  "key": "tech_pk_shielder",
-                  "name": "Global Pacification",
-                  "description": "A shielding field is deployed around a planet, creating a barrier that is permanent and impenetrable (save for some wavelengths of light).",
-                  "area": "physics",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Field Manipulation",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: Global Pacifier"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Field Manipulation 1",
-                    "(×<b style='color:lime'>2.0</b>) One must be true<br/>    •   Has Pacifist Ethic<br/>    •   One must be true<br/>\t    •   Has Fanatic Pacifist Ethic<br/>\t    •   Has Absolute Pacifist Ethic"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                },
-                {
-                  "key": "tech_pk_godray",
-                  "name": "Divine Stimulus",
-                  "description": "An arcane catalyst amplifying certain psionic wavelengths, capable of inducing hallucinations (religious experiences) in biological brains, and severe disruption (brain death) in electronic ones.",
-                  "area": "society",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Psionics",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: Divine Enforcer"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Psionics 1"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk",
-                    "One must be true\n    •   Has Spiritualist Ethic\n    •   One must be true\n\t    •   Has Fanatic Spiritualist Ethic\n\t    •   Has Absolute Spiritualist Ethic",
-                    "One must be true\n    •   Has Mind Over Matter Ascension Perk\n    •   Has Origin Teachers of the Shroud\n    •   Has Origin Endbringers\n    •   One must be true\n\t    •   Has Government Civic: Chosen\n\t    •   Has Government Civic: Chosen Many\n\t    •   Has Government Civic: Apostle Network\n\t    •   Has Government Civic: Chosen Executives\n    •   All must be true\n\t    •   Has Origin Shroud-Forged\n\t    •   Finished the Forged by the Shroud situation by supporting the Shroud"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                },
-                {
-                  "key": "tech_pk_smelter",
-                  "name": "Planet Smelting",
-                  "description": "Focusing a searing energy beam into the planet's mantle, the Smelter destabilizes its core, triggering tectonic chaos and rendering the surface violently unstable.",
-                  "area": "engineering",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Voidcraft",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: Planet Smelter"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk",
-                    "One must be true\n    •   Has Origin Red Giant\n    •   One must be true\n\t    •   Has Government Civic: Planet Forgers\n\t    •   Has Government Civic: Volcanic Nesting\n\t    •   Has Government Civic: Thermal Optimizers\n\t    •   Has Government Civic: Planetary Architects\n    •   Founder Species :\n\t    •   Has trait Thermophile\n    •   Has Galactic Hyperthermia Ascension Perk"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                },
-                {
-                  "key": "tech_pk_cracker",
-                  "name": "Core Cracking",
-                  "description": "A directed feed of thermic energy superheats the atmosphere and agitates the planet's core, setting up disastrous tectonic events. A final and comparatively minute concussive blast is then delivered, cracking the planet open.",
-                  "area": "engineering",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Voidcraft",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: World Cracker"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk",
-                    "All must be false\n    •   Has Pacifist Ethic\n    •   One must be true\n\t    •   Has Fanatic Pacifist Ethic\n\t    •   Has Absolute Pacifist Ethic"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                },
-                {
-                  "key": "tech_pk_nanobots",
-                  "name": "Atmospheric Nanobot Dispersal",
-                  "description": "Swarms of nanobots are dispersed in the atmosphere. They infect sapient beings and restructure themselves into cybernetic implants, turning their unwitting hosts into cyborgs slaved to the Machine Intelligence.",
-                  "area": "engineering",
-                  "base_factor": 0.5,
-                  "base_weight": 10.0,
-                  "category": "Voidcraft",
-                  "cost": 24000,
-                  "feature_unlocks": [
-                    "<b>Component</b>: Nanobot Diffuser"
-                  ],
-                  "is_dangerous": false,
-                  "is_rare": true,
-                  "is_start_tech": false,
-                  "prerequisites": [
-                    "tech_colossus"
-                  ],
-                  "tier": 5,
-                  "prerequisites_names": [
-                    {
-                      "name": "Colossi",
-                      "key": "tech_colossus"
-                    }
-                  ],
-                  "weight_modifiers": [
-                    "(×<b style='color:red'>0.2</b>) All must be false<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Expertise: Voidcraft 1"
-                  ],
-                  "potential": [
-                    "Has DLC Apocalypse",
-                    "Has Colossus Project Ascension Perk",
-                    "Has Government Civic: Driven Assimilator"
-                  ],
-                  "children": [],
-                  "is_event": false,
-                  "source": "vanilla"
-                }
-              ],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
           "key": "tech_nomads_mechanized_mining",
           "name": "Strategic Extraction",
           "description": "The extraction of strategic resources is a fundamental requirement for arkship operations.",
@@ -6401,58 +6412,6 @@
           ],
           "potential": [
             "Has DLC Distant Stars Story Pack"
-          ],
-          "children": [],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_repeatable_weapon_type_explosive_damage",
-          "name": "Thermodynamic Yield Control",
-          "description": "With the chemical reaction tightly controlled by missile-board microprocessors, warhead detonations can be tuned for maximum effect for local conditions at the time of impact.",
-          "area": "engineering",
-          "base_factor": 0.5,
-          "base_weight": 7.5,
-          "category": "Propulsion",
-          "cost": 50000,
-          "feature_unlocks": [
-            "Explosive Weapon Damage +5%"
-          ],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 5,
-          "prerequisites_names": [],
-          "weight_modifiers": [],
-          "potential": [
-            "One must be true\n    •   Has Technology: Antimatter Missiles\n    •   Has Technology: Whirlwind Missiles"
-          ],
-          "children": [],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_repeatable_weapon_type_explosive_fire_rate",
-          "name": "Miniaturized Pre-Igniters",
-          "description": "Advances in miniaturization allow for more rapid loading and discharging of rocket-propelled payloads.",
-          "area": "engineering",
-          "base_factor": 0.5,
-          "base_weight": 7.5,
-          "category": "Propulsion",
-          "cost": 50000,
-          "feature_unlocks": [
-            "Explosive Weapon Fire Rate +5%"
-          ],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 5,
-          "prerequisites_names": [],
-          "weight_modifiers": [],
-          "potential": [
-            "One must be true\n    •   Has Technology: Antimatter Missiles\n    •   Has Technology: Whirlwind Missiles"
           ],
           "children": [],
           "is_event": false,
@@ -6587,33 +6546,6 @@
             "Encountered an L-Gate",
             "NOT L-Gates opened by this empire",
             "NOT L-Gates opened"
-          ],
-          "children": [],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_juggernaut",
-          "name": "Juggernaut",
-          "description": "A mobile space base of unparalleled proportions, the Juggernaut ship class takes offensive warfare to a whole new level.",
-          "area": "engineering",
-          "base_factor": 0.25,
-          "base_weight": 5.0,
-          "category": "Voidcraft",
-          "cost": 24000,
-          "feature_unlocks": [],
-          "is_dangerous": false,
-          "is_rare": true,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 5,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:lime'>1.5</b>) One must be true<br/>    •   Any Leader in council has trait Curator 1<br/>    •   Any Leader in council has trait Maniacal 1<br/>    •   Any Leader in council has trait Maniacal 2<br/>    •   Any Leader in council has trait Maniacal 3",
-            "(×<b style='color:lime'>1.25</b>) Has Technology: Titans"
-          ],
-          "potential": [
-            "Has DLC Federations"
           ],
           "children": [],
           "is_event": false,

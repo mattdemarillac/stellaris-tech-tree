@@ -2121,6 +2121,77 @@
                   "children": [],
                   "is_event": false,
                   "source": "vanilla"
+                },
+                {
+                  "key": "tech_swarmer_missiles_1",
+                  "name": "Swarmer Missiles",
+                  "description": "These smaller missiles are launched in volleys and have been specifically designed to overwhelm enemy point-defense systems.",
+                  "area": "engineering",
+                  "base_factor": 1.0,
+                  "base_weight": 75.0,
+                  "category": "Propulsion",
+                  "cost": 2500,
+                  "feature_unlocks": [
+                    "<b>Component</b>: Bio-Swarmer Missiles",
+                    "<b>Component</b>: Spore Launcher",
+                    "<b>Component</b>: Swarmer Missiles",
+                    "<b>Starbase Module</b>: Swarmer Missiles"
+                  ],
+                  "is_dangerous": false,
+                  "is_rare": false,
+                  "is_start_tech": false,
+                  "prerequisites": [],
+                  "tier": 2,
+                  "prerequisites_names": [],
+                  "weight_modifiers": [
+                    "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
+                    "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                    "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
+                  ],
+                  "potential": [
+                    "One must be true\n    •   Has Technology: Harbingers\n    •   Has Technology: Stingers\n    •   Has Technology: Fusion Missiles"
+                  ],
+                  "children": [
+                    {
+                      "key": "tech_swarmer_missiles_2",
+                      "name": "Whirlwind Missiles",
+                      "description": "New miniaturization techniques will allow us to equip swarmer missiles with more powerful warheads and improved flight performance.",
+                      "area": "engineering",
+                      "base_factor": 1.0,
+                      "base_weight": 40.0,
+                      "category": "Propulsion",
+                      "cost": 10000,
+                      "feature_unlocks": [
+                        "<b>Component</b>: Barbed Spore Launcher",
+                        "<b>Component</b>: Bio-Whirlwind Missiles",
+                        "<b>Component</b>: Whirlwind Missiles"
+                      ],
+                      "is_dangerous": false,
+                      "is_rare": false,
+                      "is_start_tech": false,
+                      "prerequisites": [
+                        "tech_swarmer_missiles_1"
+                      ],
+                      "tier": 4,
+                      "prerequisites_names": [
+                        {
+                          "name": "Swarmer Missiles",
+                          "key": "tech_swarmer_missiles_1"
+                        }
+                      ],
+                      "weight_modifiers": [
+                        "(×<b style='color:lime'>1.25</b>) Has Militarist Ethic",
+                        "(×<b style='color:lime'>1.5</b>) Has Fanatic Militarist Ethic",
+                        "(×<b style='color:lime'>1.75</b>) Has Absolute Militarist Ethic"
+                      ],
+                      "potential": [],
+                      "children": [],
+                      "is_event": false,
+                      "source": "vanilla"
+                    }
+                  ],
+                  "is_event": false,
+                  "source": "vanilla"
                 }
               ],
               "is_event": false,
@@ -4581,6 +4652,105 @@
               "source": "vanilla"
             },
             {
+              "key": "tech_terrestrial_sculpting",
+              "name": "Terrestrial Sculpting",
+              "description": "There is no simple solution to the problem of macro-scale reshaping of planetary crusts - only bigger trowels and orbitally-deployed drills.",
+              "area": "society",
+              "base_factor": 1.5,
+              "base_weight": 105.0,
+              "category": "New Worlds",
+              "cost": 3000,
+              "feature_unlocks": [
+                "<b>Edict</b>: Terraforming Gases",
+                "<b>Feature : </b>Terraforming"
+              ],
+              "is_dangerous": false,
+              "is_rare": false,
+              "is_start_tech": false,
+              "prerequisites": [],
+              "tier": 2,
+              "prerequisites_names": [],
+              "weight_modifiers": [
+                "(×<b style='color:red'>0.0</b>) All must be true<br/>    •   Founder Species :<br/>\t    •   Is Lithoid<br/>    •   Has Government Civic: Devouring Swarm<br/>    •   Does NOT have Origin Wilderness",
+                "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition",
+                "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has trait Aquatic<br/>    •   Has trait Waterproof",
+                "(×<b style='color:lime'>1.25</b>) Has Origin Life-Seeded",
+                "(+<b style='color:lime'>5</b>) Has Origin Wilderness"
+              ],
+              "potential": [
+                "One must be true\n    •   Has Technology: New Worlds Protocol\n    •   Has Technology: Planetary Engineering",
+                "Is NOT a Nomadic Empire"
+              ],
+              "children": [
+                {
+                  "key": "tech_ecological_adaptation",
+                  "name": "Ecological Adaptation",
+                  "description": "By adapting planetary ecosystems to large-scale environmental changes we can turn terraformation into a less disruptive process.",
+                  "area": "society",
+                  "base_factor": 1.0,
+                  "base_weight": 60.0,
+                  "category": "New Worlds",
+                  "cost": 5000,
+                  "feature_unlocks": [
+                    "<b>Feature : </b>Ecological Adaptation"
+                  ],
+                  "is_dangerous": false,
+                  "is_rare": false,
+                  "is_start_tech": false,
+                  "prerequisites": [
+                    "tech_terrestrial_sculpting"
+                  ],
+                  "tier": 3,
+                  "prerequisites_names": [
+                    {
+                      "name": "Terrestrial Sculpting",
+                      "key": "tech_terrestrial_sculpting"
+                    }
+                  ],
+                  "weight_modifiers": [
+                    "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
+                  ],
+                  "potential": [],
+                  "children": [],
+                  "is_event": false,
+                  "source": "vanilla"
+                },
+                {
+                  "key": "tech_climate_restoration",
+                  "name": "Climate Restoration",
+                  "description": "By advancing our understanding of atmospheric transformation, we will be able to terraform even the most ecologically devastated worlds.",
+                  "area": "society",
+                  "base_factor": 1.0,
+                  "base_weight": 45.0,
+                  "category": "New Worlds",
+                  "cost": 8000,
+                  "feature_unlocks": [],
+                  "is_dangerous": false,
+                  "is_rare": false,
+                  "is_start_tech": false,
+                  "prerequisites": [
+                    "tech_terrestrial_sculpting"
+                  ],
+                  "tier": 4,
+                  "prerequisites_names": [
+                    {
+                      "name": "Terrestrial Sculpting",
+                      "key": "tech_terrestrial_sculpting"
+                    }
+                  ],
+                  "weight_modifiers": [
+                    "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
+                  ],
+                  "potential": [],
+                  "children": [],
+                  "is_event": false,
+                  "source": "vanilla"
+                }
+              ],
+              "is_event": false,
+              "source": "vanilla"
+            },
+            {
               "key": "tech_mountain_range",
               "name": "Planetary Resurfacing",
               "description": "With the advent of clean fusion, automation, and matter compression technologies, it was only a matter of time before mountain top removal became mountain range removal.",
@@ -4864,105 +5034,6 @@
                 }
               ],
               "weight_modifiers": [],
-              "potential": [],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            }
-          ],
-          "is_event": false,
-          "source": "vanilla"
-        },
-        {
-          "key": "tech_terrestrial_sculpting",
-          "name": "Terrestrial Sculpting",
-          "description": "There is no simple solution to the problem of macro-scale reshaping of planetary crusts - only bigger trowels and orbitally-deployed drills.",
-          "area": "society",
-          "base_factor": 1.5,
-          "base_weight": 105.0,
-          "category": "New Worlds",
-          "cost": 3000,
-          "feature_unlocks": [
-            "<b>Edict</b>: Terraforming Gases",
-            "<b>Feature : </b>Terraforming"
-          ],
-          "is_dangerous": false,
-          "is_rare": false,
-          "is_start_tech": false,
-          "prerequisites": [],
-          "tier": 2,
-          "prerequisites_names": [],
-          "weight_modifiers": [
-            "(×<b style='color:red'>0.0</b>) All must be true<br/>    •   Founder Species :<br/>\t    •   Is Lithoid<br/>    •   Has Government Civic: Devouring Swarm<br/>    •   Does NOT have Origin Wilderness",
-            "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition",
-            "(×<b style='color:lime'>1.25</b>) One must be true<br/>    •   Has trait Aquatic<br/>    •   Has trait Waterproof",
-            "(×<b style='color:lime'>1.25</b>) Has Origin Life-Seeded",
-            "(+<b style='color:lime'>5</b>) Has Origin Wilderness"
-          ],
-          "potential": [
-            "One must be true\n    •   Has Technology: New Worlds Protocol\n    •   Has Technology: Planetary Engineering",
-            "Is NOT a Nomadic Empire"
-          ],
-          "children": [
-            {
-              "key": "tech_ecological_adaptation",
-              "name": "Ecological Adaptation",
-              "description": "By adapting planetary ecosystems to large-scale environmental changes we can turn terraformation into a less disruptive process.",
-              "area": "society",
-              "base_factor": 1.0,
-              "base_weight": 60.0,
-              "category": "New Worlds",
-              "cost": 5000,
-              "feature_unlocks": [
-                "<b>Feature : </b>Ecological Adaptation"
-              ],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_terrestrial_sculpting"
-              ],
-              "tier": 3,
-              "prerequisites_names": [
-                {
-                  "name": "Terrestrial Sculpting",
-                  "key": "tech_terrestrial_sculpting"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
-              ],
-              "potential": [],
-              "children": [],
-              "is_event": false,
-              "source": "vanilla"
-            },
-            {
-              "key": "tech_climate_restoration",
-              "name": "Climate Restoration",
-              "description": "By advancing our understanding of atmospheric transformation, we will be able to terraform even the most ecologically devastated worlds.",
-              "area": "society",
-              "base_factor": 1.0,
-              "base_weight": 45.0,
-              "category": "New Worlds",
-              "cost": 8000,
-              "feature_unlocks": [],
-              "is_dangerous": false,
-              "is_rare": false,
-              "is_start_tech": false,
-              "prerequisites": [
-                "tech_terrestrial_sculpting"
-              ],
-              "tier": 4,
-              "prerequisites_names": [
-                {
-                  "name": "Terrestrial Sculpting",
-                  "key": "tech_terrestrial_sculpting"
-                }
-              ],
-              "weight_modifiers": [
-                "(×<b style='color:lime'>1.25</b>) Has Expansion Traditions Tradition"
-              ],
               "potential": [],
               "children": [],
               "is_event": false,
